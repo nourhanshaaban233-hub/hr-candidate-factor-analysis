@@ -7,7 +7,7 @@ HR researchers scored job candidates on **12 attributes**: academic record, appe
 ![Statistics](https://img.shields.io/badge/Statistics-KMO%20%7C%20Bartlett-0A7D70)
 
 <p align="center">
-  <img src="assets/factor_analysis_c088.png" width="80%" alt="Factor loadings for each candidate attribute">
+  <img src="assets/factor-loadings-heatmap.png" width="80%" alt="Factor loadings for each candidate attribute">
 </p>
 
 ---
@@ -41,8 +41,8 @@ The 12 ratings collapse into **two underlying factors**:
 So when a panel rates a candidate, it is mostly answering two questions: *"Can they do the job?"* and *"Will we enjoy working with them?"*
 
 <p align="center">
-  <img src="assets/factor_analysis_c043.png" width="55%" alt="Correlation heatmap of the 12 attributes">
-  <img src="assets/factor_analysis_c082.png" width="40%" alt="Scree plot used to choose the number of factors">
+  <img src="assets/correlation-heatmap.png" width="55%" alt="Correlation heatmap of the 12 attributes">
+  <img src="assets/scree-plot.png" width="40%" alt="Scree plot used to choose the number of factors">
 </p>
 <p align="center"><sub>Correlation matrix · scree plot used to choose the number of factors</sub></p>
 
