@@ -1,4 +1,4 @@
-# 🧩 What Really Drives Candidate Ratings? · Factor Analysis
+﻿# 🧩 What Really Drives Candidate Ratings? · Factor Analysis
 
 HR researchers scored job candidates on **12 attributes**: academic record, appearance, experience, job fit, letter, likeability, potential, resume, self-confidence and more. Are there really 12 separate things being measured, or a few hidden factors behind them? This project uses **exploratory factor analysis** to find out.
 
@@ -49,8 +49,8 @@ So when a panel rates a candidate, it is mostly answering two questions: *"Can t
 ## How to run
 
 ```bash
-git clone https://github.com/nourhanshaaban233-hub/hr-candidate-factor-analysis.git
-cd hr-candidate-factor-analysis
+git clone https://github.com/nourhanshaaban233-hub/job-candidate-factor-analysis.git
+cd job-candidate-factor-analysis
 pip install -r requirements.txt
 jupyter lab notebooks/factor_analysis.ipynb
 ```
