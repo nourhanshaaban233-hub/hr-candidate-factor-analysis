@@ -1,9 +1,11 @@
 # 🧩 What Do Interviewers Really Rate?
 
+<p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/overview-dark.svg">
-  <img src="assets/overview-light.svg" width="100%" alt="Twelve scores mostly answer two questions. Can they do the job: experience 0.89, potential 0.82, academic record 0.78, job fit 0.67. Do we like meeting them: likeability 0.84, appearance 0.82, self-confidence 0.82, communication 0.70. 12 → 2 scores to hidden questions. 66% of the differences explained.">
+  <img src="assets/overview-light.svg" width="480" alt="Twelve scores mostly answer two questions. Can they do the job: experience 0.89, potential 0.82, academic record 0.78, job fit 0.67. Do we like meeting them: likeability 0.84, appearance 0.82, self-confidence 0.82, communication 0.70. 12 → 2 scores to hidden questions. 66% of the differences explained.">
 </picture>
+</p>
 
 Job candidates were scored on 12 things, from experience to likeability. This project asks whether those are really 12 different judgements.
 
